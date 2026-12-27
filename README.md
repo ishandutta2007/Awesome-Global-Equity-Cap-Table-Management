@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Deel Equity Management](https://deel.com)**  
-
-  Global equity and token management hub enabling companies to issue, track, and report compliant stock options and grants across 90+ countries directly alongside payroll and HR.
-
-
-
-- **[Carta](https://carta.com)**  
-
-  End-to-end equity management platform offering digital cap tables, 409A valuations, employee equity portals, tender offer execution, and investor reporting from seed to IPO.
-
-
-
-- **[Pulley](https://pulley.com)**  
-
-  Founder-focused cap table and equity management software specializing in rapid onboarding, SAFEs/convertible note modeling, 409A valuations, and waterfall simulations.
-
-
-
-- **[Eqvista](https://eqvista.com/)**  
-
-  Comprehensive equity management and valuation platform providing cap table tracking, NACVA-certified 409A valuations, Waterfall/Round modeling, and electronic share issuance.
-
-
-
-- **[Cake Equity](https://cakeequity.com)**  
-
-  Startup equity and cap table platform built for international teams with automated ESOP/option pool management, SAFE note execution, investor data rooms, and employee equity apps.
-
-
-
-- **[Morgan Stanley at Work (Shareworks)](https://morganstanley.com)**  
-
-  Enterprise equity compensation and global stock plan administration platform serving late-stage private and public corporations across 150+ countries.
-
-
-
-- **[Vestd](https://vestd.com)**  
-
-  UK and European share scheme and equity management platform automating Companies House filings, EMI/CSOP option schemes, board resolutions, and dynamic cap tables.
-
-
-
-- **[Ledgy](https://ledgy.com/)**  
-
-  European-leading equity and executive compensation platform supporting multi-jurisdiction share plans across 47+ countries, IFRS 2 reporting, and interactive round modeling.
-
-
-
-- **[Captable.io (LTSE Equity)](https://captable.io)**  
-
-  Accessible cap table and equity modeling platform enabling early-stage founders to track shareholders, model dilution scenarios, and manage option grants cleanly.
-
-
-
-- **[Rippling Equity Management](https://rippling.com)**  
-
-  HRIS-integrated equity administration module automating option grant approvals, board consents, vesting tracking, and global tax withholding upon employee lifecycle events.
+| Platform | Description | Pricing (Starting Paid Tier) | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Morgan Stanley at Work (Shareworks)](https://morganstanley.com)** | Enterprise equity compensation and global stock plan administration platform serving late-stage private and public corporations across 150+ countries. | Enterprise custom quote (modular SaaS, typically $10,000+/yr) | No free tier or free trial (free mobile app only for employees of paying clients) | ~$263.6B market cap (NYSE: MS); $70.65B net revenue (2025) |
+| **[Deel Equity Management](https://deel.com)** | Global equity and token management hub enabling companies to issue, track, and report compliant stock options and grants across 90+ countries directly alongside payroll and HR. | Core equity sync $0 with Deel HR; Deel Compensation from $15/user/mo; Payroll from $24–$29/employee/mo; EOR from $599/employee/mo | Deel HR free forever up to 200 employees; no self-service free trial for paid modules (demo only) | $17.3B valuation (Series E); $1B+ ARR (~$1.4B–$1.5B annualized) |
+| **[Rippling Equity Management](https://rippling.com)** | HRIS-integrated equity administration module automating option grant approvals, board consents, vesting tracking, and global tax withholding upon employee lifecycle events. | Starts at $8/employee/mo + monthly base platform fee (requires separate equity platform like Carta) | No free tier or free trial (sales-led demo only) | $16.8B valuation (Series G); $1B+ ARR |
+| **[Carta](https://carta.com)** | End-to-end equity management platform offering digital cap tables, 409A valuations, employee equity portals, tender offer execution, and investor reporting from seed to IPO. | Paid plans (Build/Grow/Scale) start around $3,000/yr (median ~$14,000–$15,000/yr) | Launch plan free forever up to 25 stakeholders and <$1M raised (excludes 409A valuations) | $7.4B peak valuation (~$5.8B implied at 9.2x); ~$633M ARR (2026 est.) |
+| **[Pulley](https://pulley.com)** *(sunset)* | Founder-focused cap table and equity management software specializing in rapid onboarding, SAFEs/convertible note modeling, 409A valuations, and waterfall simulations. | Starter plan was $100–$120/mo (~$1,200/yr) for up to 25 stakeholders; Growth plan ~$3,500/yr | No free forever tier; 14-day free trial (platform sunset, migrating to Carta) | ~$114M total funding raised (Series B) |
+| **[Ledgy](https://ledgy.com/)** | European-leading equity and executive compensation platform supporting multi-jurisdiction share plans across 47+ countries, IFRS 2 reporting, and interactive round modeling. | Growth plan starts at €3/stakeholder/mo; Scale/Enterprise from €300/mo | Launch plan free forever up to 25 stakeholders, 5 equity plan grants, 1 scenario, and 50MB storage | $97M–$120M valuation (Series B, $33.5M–$34M raised); ~$5M–$10M ARR |
+| **[Cake Equity](https://cakeequity.com)** | Startup equity and cap table platform built for international teams with automated ESOP/option pool management, SAFE note execution, investor data rooms, and employee equity apps. | Build plan starts at $1,000/yr (~$83.33/mo) for up to 25 stakeholders; Team plan $2,750/yr | Free forever up to 5 stakeholders (read-only import above 5 stakeholders) | ~$37M+ estimated valuation; ~$3.4M+ ARR |
+| **[Vestd](https://vestd.com)** | UK and European share scheme and equity management platform automating Companies House filings, EMI/CSOP option schemes, board resolutions, and dynamic cap tables. | Essentials/Lite starts at £25/mo; Starter/Self-Serve from £220/mo (up to 5 recipients); Guided from £420/mo | Free forever plan for basic digital cap table, Companies House sync, and round modeling (no time-limited trial) | ~$5.17M total funding raised; ~$9.4M ARR |
+| **[Eqvista](https://eqvista.com/)** | Comprehensive equity management and valuation platform providing cap table tracking, NACVA-certified 409A valuations, Waterfall/Round modeling, and electronic share issuance. | Premium Cap Table at $2/stakeholder/mo; 409A + Cap Table bundles start at $990/yr (pre-revenue) | Free forever up to 20 stakeholders and fewer than 3 users | ~$5M total funding raised (Series A) |
+| **[Captable.io (LTSE Equity)](https://captable.io)** *(sunset)* | Accessible cap table and equity modeling platform enabling early-stage founders to track shareholders, model dilution scenarios, and manage option grants cleanly. | Fundamentals plan was $60/mo; Boost plan from $330/mo | Basic plan was free forever up to 10 stakeholders and <$1M raised (platform shut down) | Subsidiary of LTSE (Long-Term Stock Exchange) |
 
 
 
