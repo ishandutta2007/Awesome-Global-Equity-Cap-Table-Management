@@ -57,7 +57,7 @@ The global cap table and equity management software market is estimated at **$84
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted descending by GitHub Stars_Count. Click any Stars_Badge to view the repository's stargazers.*
+*Sorted descending by GitHub_Stars_Count. Click any Stars_Badge to view the repository's stargazers.*
 
 - **[NocoDB (`nocodb/nocodb`)](https://github.com/nocodb/nocodb)** [![GitHub_Stars](https://img.shields.io/github/stars/nocodb/nocodb?style=social&color=white)](https://github.com/nocodb/nocodb/stargazers)  
   Open-source relational spreadsheet database widely used by founders and legal ops teams to build customizable vesting trackers, stakeholder registries, and SAFE conversion tables.
