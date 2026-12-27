@@ -1,46 +1,44 @@
-# Awesome-Global-Equity-Cap-Table-Management
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Global Equity & Cap Table Management Banner" width="100%"/>
+</p>
 
-## Top Global Equity & Cap Table Management Ecosystem
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Global-Equity-Cap-Table-Management/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Global-Equity-Cap-Table-Management?style=flat-square" alt="GitHub Stars"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Global-Equity-Cap-Table-Management/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome"/></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
+# 🚀 Awesome Global Equity & Cap Table Management
 
+**The definitive curated directory of Cap Table Management Software, Equity Administration Platforms, 409A Valuation Tools, and Open-Source OCF (Open Cap Table Format) Projects.**
 
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-
-*Focused on Cap Table Modeling, ESOP/RSU Vesting Administration, 409A Valuations, Dilution Forecasting & Open Cap Format (OCF)*  
+*Focused on Cap Table Modeling, ESOP / RSU / ISO / NSO Vesting Administration, 409A & IFRS 2 Valuations, SAFE & Priced-Round Dilution Waterfalls, and Cross-Border Equity Tax Compliance.*
 
 **Last updated: December 2026**
 
+This repository tracks leading **SaaS equity management platforms** and **open-source GitHub projects** for **Global Equity & Cap Table Management**. These tools maintain single-source-of-truth capitalization tables, automate employee stock option and RSU vesting schedules, generate SAFE and convertible note dilution waterfalls, streamline 409A/IFRS 2 valuations, and ensure multi-jurisdiction equity tax compliance for startups, CFOs, legal counsel, and developers.
 
+---
 
-This repository tracks notable **SaaS platforms** and **open-source projects** for **Global Equity & Cap Table Management**. These tools maintain single-source-of-truth capitalization tables, automate employee stock option (ISO/NSO/EMI/ESOP) and RSU vesting schedules, generate SAFE and priced-round dilution waterfalls, streamline 409A/IFRS 2 valuations, and ensure cross-border equity tax compliance.
+## 📑 Table of Contents
 
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [💼 SaaS / Hosted Platforms](#-saas--hosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⭐ Star History](#-star-history)
+- [💖 Support](#-support)
 
+---
 
-**Examples** include Deel Equity Management, Carta, Pulley, Eqvista, Cake Equity, Shareworks, Vestd, Ledgy, Captable.io, and Rippling (the category leaders). 
+## 📊 Sector Overview & Market Dynamics
 
+The global cap table and equity management software market is estimated at **$840M–$1.65B in 2025–2026**, growing at a **~12%–14% CAGR** as private companies digitize equity administration, 409A/IFRS 2 valuations, and cross-border compliance. The sector is **moderately concentrated at the top** around dominant North American leader Carta, yet **fragmented underneath** with a growing long tail of regional and global challengers (such as Deel, Ledgy, Cake Equity, and Vestd) competing on multi-jurisdiction tax rules and transparent pricing.
 
+---
 
-**Open-source emphasis**: This section is heavily expanded with every major active project for self-hosted cap table platforms, Open Cap Table Format (OCF) schemas/CLIs, waterfall dilution calculators, and on-chain/off-chain equity registries — ideal for startup founders, CFOs, legal counsel, and developers building transparent, vendor-lock-in-free equity infrastructure.
-
-
-
-Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
-
-
-
-## Table of Contents
-
-- [SaaS/Hosted Platforms](#saashosted-platforms)
-
-- [Open-Source GitHub Projects](#open-source-github-projects)
-
-- [How to Contribute](#how-to-contribute)
-
-- [Disclaimer](#disclaimer)
-
-
-
-## SaaS/Hosted Platforms
+## 💼 SaaS / Hosted Platforms
 
 | Platform | Description | Pricing (Starting Paid Tier) | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -55,148 +53,77 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 | **[Eqvista](https://eqvista.com/)** | Comprehensive equity management and valuation platform providing cap table tracking, NACVA-certified 409A valuations, Waterfall/Round modeling, and electronic share issuance. | Premium Cap Table at $2/stakeholder/mo; 409A + Cap Table bundles start at $990/yr (pre-revenue) | Free forever up to 20 stakeholders and fewer than 3 users | ~$5M total funding raised (Series A) |
 | **[Captable.io (LTSE Equity)](https://captable.io)** *(sunset)* | Accessible cap table and equity modeling platform enabling early-stage founders to track shareholders, model dilution scenarios, and manage option grants cleanly. | Fundamentals plan was $60/mo; Boost plan from $330/mo | Basic plan was free forever up to 10 stakeholders and <$1M raised (platform shut down) | Subsidiary of LTSE (Long-Term Stock Exchange) |
 
+---
 
+## 🛠️ Open-Source GitHub Projects
 
-## Open-Source GitHub Projects
+*Sorted descending by GitHub star count. Click any star badge to view the repository's stargazers.*
 
+- **[NocoDB (`nocodb/nocodb`)](https://github.com/nocodb/nocodb)** [![GitHub stars](https://img.shields.io/github/stars/nocodb/nocodb?style=social&color=white)](https://github.com/nocodb/nocodb/stargazers)  
+  Open-source relational spreadsheet database widely used by founders and legal ops teams to build customizable vesting trackers, stakeholder registries, and SAFE conversion tables.
 
+- **[Paperless-ngx (`paperless-ngx/paperless-ngx`)](https://github.com/paperless-ngx/paperless-ngx)** [![GitHub stars](https://img.shields.io/github/stars/paperless-ngx/paperless-ngx?style=social&color=white)](https://github.com/paperless-ngx/paperless-ngx/stargazers)  
+  Self-hosted open-source document management system with OCR for organizing signed stock certificates, 409A valuation reports, 83(b) filings, and board minutes.
 
-- **[Open Cap Table Coalition (`Open-Cap-Format-OCF`)](https://github.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF)**  
-
-  Industry-standard open-source JSON Schema, TypeScript types, and CLI toolkit (`@open-captable/cli`) defining portable, vendor-neutral capitalization table data structures.
-
-
-
-- **[OpenCap Stack (`Open-Cap-Stack/opencap`)](https://github.com/Open-Cap-Stack/opencap)**  
-
-  Full-featured open-source cap table and equity management platform aligned with OCF schemas, supporting share classes, SAFE notes, vesting schedules, 409A tracking, and data rooms.
-
-
-
-- **[Captable (`captableinc/captable`)](https://github.com/captableinc/captable)**  
-
-  Self-hosted open-source cap table alternative built with TypeScript, PostgreSQL, and MinIO for managing stakeholders, equity grants, vesting, and investor access.
-
-
-
-- **[Capy (`zain/capy`)](https://github.com/zain/capy)**  
-
-  Clean, open-source cap table management web application featuring Pulley Excel import, pre/post-money SAFE round modeling, vesting schedules, and CSV/Excel exports.
-
-
-
-- **[CapTablex (`captablex/captablex`)](https://github.com/captablex/captablex)**  
-
-  Real-time, OCF 1.0.0-compliant capitalization table manager built with Elixir/Phoenix LiveView featuring a built-in liquidation preference waterfall calculator.
-
-
-
-- **[Open Cap eXcel (`Open-Cap-Table-Coalition/ocx`)](https://github.com)**  
-
-  Official open-source utility converting machine-readable Open Cap Format (OCF) packages into standardized, human-readable Excel cap table workbooks.
-
-
-
-- **[OCF-Tools (`Open-Cap-Table-Coalition/OCF-Tools`)](https://github.com)**  
-
-  Open-source TypeScript rules engine for cap table security sequencing, event validation, and ownership aggregation across OCF objects.
-
-
-
-- **[Open Cap Table Protocol (`Open-Captable-Protocol/ocp`)](https://github.com/Open-Captable-Protocol/ocp)**  
-
-  Open-source Solidity smart contract suite implementing the Open Cap Format (OCF) standard for programmable on-chain equity, warrants, and stock plans across EVM networks.
-
-
-
-- **[Transfer Agent Protocol (`transfer-agent-protocol/tap-cap-table`)](https://github.com/transfer-agent-protocol/tap-cap-table)**  
-
-  Hybrid on-chain/off-chain cap table platform combining Solidity contracts with a Node.js API server implementing OCF standards for compliant equity ledgers.
-
-
-
-- **[NanoCapTable (`PubInv/nano-cap-table`)](https://github.com/PubInv/nano-cap-table)**  
-
-  Lightweight, browser-based open-source equity tracking tool designed for early-stage projects and cooperatives to track contributor share splits prior to formal incorporation.
-
-
-
-- **[The Open Guide to Equity Compensation (`jlevy/og-equity-compensation`)](https://github.com)**  
-
-  Community-maintained open-source handbook and financial modeling reference covering ISOs, NSOs, RSUs, 83(b) elections, AMT tax calculations, and dilution math.
-
-
-
-- **[Documenso](https://github.com)**  
-
-  Leading open-source DocuSign alternative for executing board resolutions, founder stock purchase agreements (RSPAs), SAFE notes, and employee option grant notices.
-
-
-
-- **[DocuSeal](https://github.com)**  
-
-  Self-hosted open-source document signing and fillable form platform ideal for collecting 83(b) election acknowledgments, accredited investor questionnaires, and grant acceptances.
-
-
-
-- **[Docassemble](https://github.com)**  
-
-  Open-source guided legal interview engine capable of generating customized equity incentive plans, option grant agreements, and board consent packages.
-
-
-
-- **[Y Combinator / Series Seed / NVCA Open Legal Templates](https://github.com)**  
-
-  Open-source repositories of standardized venture financing documents, post-money SAFEs, and corporate equity charter templates.
-
-
-
-- **[ERPNext (Frappe Share Management)](https://github.com)**  
-
+- **[ERPNext (`frappe/erpnext`)](https://github.com/frappe/erpnext)** [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
   Open-source ERP featuring a native Shareholder and Share Transfer module tracking share classes, folio numbers, dividend distributions, and ledger entries.
 
+- **[DocuSeal (`docusealco/docuseal`)](https://github.com/docusealco/docuseal)** [![GitHub stars](https://img.shields.io/github/stars/docusealco/docuseal?style=social&color=white)](https://github.com/docusealco/docuseal/stargazers)  
+  Self-hosted open-source document signing and fillable form platform ideal for collecting 83(b) election acknowledgments, accredited investor questionnaires, and grant acceptances.
 
+- **[Documenso (`documenso/documenso`)](https://github.com/documenso/documenso)** [![GitHub stars](https://img.shields.io/github/stars/documenso/documenso?style=social&color=white)](https://github.com/documenso/documenso/stargazers)  
+  Leading open-source DocuSign alternative for executing board resolutions, founder stock purchase agreements (RSPAs), SAFE notes, and employee option grant notices.
 
-- **[Paperless-ngx](https://github.com)**  
+- **[Loomio (`loomio/loomio`)](https://github.com/loomio/loomio)** [![GitHub stars](https://img.shields.io/github/stars/loomio/loomio?style=social&color=white)](https://github.com/loomio/loomio/stargazers)  
+  Open-source collaborative decision-making and governance platform used for shareholder proposals, proxy voting, and board resolution approvals.
 
-  Self-hosted open-source document management system with OCR for organizing signed stock certificates, 409A valuation reports, and board minutes.
+- **[Decidim (`decidim/decidim`)](https://github.com/decidim/decidim)** [![GitHub stars](https://img.shields.io/github/stars/decidim/decidim?style=social&color=white)](https://github.com/decidim/decidim/stargazers)  
+  Open-source participatory governance framework supporting verifiable stakeholder voting, assemblies, and transparent corporate governance workflows.
 
+- **[Docassemble (`jhpyle/docassemble`)](https://github.com/jhpyle/docassemble)** [![GitHub stars](https://img.shields.io/github/stars/jhpyle/docassemble?style=social&color=white)](https://github.com/jhpyle/docassemble/stargazers)  
+  Open-source guided legal interview engine capable of generating customized equity incentive plans, option grant agreements, and board consent packages.
 
+- **[Captable (`captableinc/captable`)](https://github.com/captableinc/captable)** [![GitHub stars](https://img.shields.io/github/stars/captableinc/captable?style=social&color=white)](https://github.com/captableinc/captable/stargazers)  
+  Self-hosted open-source cap table alternative built with TypeScript, PostgreSQL, and MinIO for managing stakeholders, equity grants, vesting, and investor access.
 
-- **[NocoDB / Baserow](https://github.com)**  
+- **[Open Cap Table Coalition (`Open-Cap-Table-Coalition/Open-Cap-Format-OCF`)](https://github.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF)** [![GitHub stars](https://img.shields.io/github/stars/Open-Cap-Table-Coalition/Open-Cap-Format-OCF?style=social&color=white)](https://github.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/stargazers)  
+  Industry-standard open-source JSON Schema, TypeScript types, and CLI toolkit (`@open-captable/cli`) defining portable, vendor-neutral capitalization table data structures.
 
-  Open-source relational spreadsheet databases widely used by founders and legal ops teams to build customizable vesting trackers and SAFE conversion tables.
+- **[OpenCap Stack (`Open-Cap-Stack/opencap`)](https://github.com/Open-Cap-Stack/opencap)** [![GitHub stars](https://img.shields.io/github/stars/Open-Cap-Stack/opencap?style=social&color=white)](https://github.com/Open-Cap-Stack/opencap/stargazers)  
+  Full-featured open-source cap table and equity management platform aligned with OCF schemas, supporting share classes, SAFE notes, vesting schedules, 409A tracking, and data rooms.
 
+- **[Capy (`zain/capy`)](https://github.com/zain/capy)** [![GitHub stars](https://img.shields.io/github/stars/zain/capy?style=social&color=white)](https://github.com/zain/capy/stargazers)  
+  Lightweight open-source cap table modeling and dilution calculation project for early-stage startups.
 
+- **[Tevatron (`Open-Cap-Table-Coalition/Tevatron`)](https://github.com/Open-Cap-Table-Coalition/Tevatron)** [![GitHub stars](https://img.shields.io/github/stars/Open-Cap-Table-Coalition/Tevatron?style=social&color=white)](https://github.com/Open-Cap-Table-Coalition/Tevatron/stargazers)  
+  Open-source tooling converting Carta OpenAPI schemas into portable Open Cap Table Format (OCF) data structures.
 
-### Additional Strong Open-Source Options
+**🧩 Recommended Open-Source Stack**: Combine **OpenCap Stack** or **Captable** (core OCF-compliant cap table & waterfall engine) with **Open-Cap-Format-OCF CLI** (portable JSON backup & validation), **Documenso** or **DocuSeal** (option grant & SAFE e-signatures), and **Paperless-ngx** (409A & signed certificate vault) for a complete, sovereign equity management platform.
 
+---
 
+## 🤝 How to Contribute
 
-- **[Tevatron (`Open-Cap-Table-Coalition/Tevatron`)](https://github.com/Open-Cap-Table-Coalition)** for open-source tooling converting Carta OpenAPI schemas into portable OCF data formats.
+Contributions are welcome! 🎉
 
-- **[Startup Dilution & Waterfall Simulators](https://github.com)** in Python and TypeScript for modeling participating preferred stock, anti-dilution ratchets, and exit payouts.
+1. Fork the repository.
+2. Add or edit entries in `README.md` (follow the existing table or list format).
+3. Include: name, official link, 1–2 sentence factual description, and whether it's SaaS or open-source.
+4. Submit a Pull Request with a short explanation.
 
-- **[ASC 718 / IFRS 2 Stock-Based Compensation Calculators](https://github.com)** using Black-Scholes-Merton and lattice models in Python/R for financial statement expense recognition.
+---
 
-- **[Decidim / Loomio](https://github.com)** for open-source shareholder governance, proxy voting, and board resolution approvals.
+## ⭐ Star History
 
-- Many community **83(b) Election Generators**, **EMI/ESOP Vesting Schedule Parsers**, and **Google Sheets / Excel OCF Validators** for startup finance teams.
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Global-Equity-Cap-Table-Management&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Global-Equity-Cap-Table-Management&type=date&legend=top-left)
 
+---
 
+## 💖 Support
 
-**Frameworks for building custom systems**: Combine **OpenCap Stack** or **CapTablex** (core OCF-compliant cap table & waterfall engine) with **Open-Cap-Format-OCF CLI** (portable JSON backup & validation), **Documenso** (option grant & SAFE e-signatures), and **Paperless-ngx** (409A & signed certificate vault) for a complete, sovereign equity management platform.
-
-
-
-## How to Contribute
-
-
-
-1. Fork the repo.
-
-2. Add/edit entries in `README.md` (follow existing format).
-
-3. Include: name, link, 1–2 sentence description, and whether it's SaaS or open-source.
-
-4. Submit PR with a short explanation.
+Thank you for exploring **Awesome Global Equity & Cap Table Management**! 🙏  
+If you found this curated list helpful, please consider:
+- ⭐ **Starring** this repository
+- 🍴 **Forking** it to customize for your team
+- 📢 **Sharing** it with founders, CFOs, legal counsel, and developers
+- ☕ **Buying me a coffee** via the [GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007)

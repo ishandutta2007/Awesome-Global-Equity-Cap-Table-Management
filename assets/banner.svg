@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="50%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#334155" stroke-width="0.6" stroke-opacity="0.35"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#grid)"/>
+
+  <!-- Animated Background Orbs -->
+  <circle cx="220" cy="110" r="150" fill="url(#orb1)">
+    <animate attributeName="cx" values="220;280;220" dur="8s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="110;150;110" dur="8s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="980" cy="210" r="170" fill="url(#orb2)">
+    <animate attributeName="cx" values="980;920;980" dur="10s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="210;170;210" dur="10s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Animated Background Cap Table / Equity Growth Curve -->
+  <path d="M 80 265 Q 280 250, 460 215 T 820 155 T 1120 75" fill="none" stroke="url(#accentGrad)" stroke-width="2.5" stroke-opacity="0.45" stroke-dasharray="1200" stroke-dashoffset="1200">
+    <animate attributeName="stroke-dashoffset" from="1200" to="0" dur="3.5s" fill="freeze"/>
+  </path>
+
+  <!-- Subtle Animated Nodes on Curve -->
+  <circle cx="460" cy="215" r="4" fill="#38bdf8" opacity="0.6">
+    <animate attributeName="r" values="4;6.5;4" dur="3s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="820" cy="155" r="4" fill="#818cf8" opacity="0.6">
+    <animate attributeName="r" values="4;6.5;4" dur="3s" begin="1s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="1120" cy="75" r="5" fill="#c084fc" opacity="0.7">
+    <animate attributeName="r" values="5;8;5" dur="3s" begin="2s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Foreground Text Container (Always on top, never obscured) -->
+  <g>
+    <rect x="60" y="55" width="1080" height="210" rx="12" fill="#0f172a" fill-opacity="0.55" stroke="#475569" stroke-opacity="0.4" stroke-width="1"/>
+    <text x="600" y="132" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="40" font-weight="800" fill="#f8fafc" letter-spacing="0.5">
+      Awesome Global Equity &amp; Cap Table Management
+    </text>
+    <line x1="360" y1="154" x2="840" y2="154" stroke="url(#accentGrad)" stroke-width="3" stroke-linecap="round"/>
+    <text x="600" y="192" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="500" fill="#cbd5e1">
+      Curated SaaS Platforms, OCF Schemas, 409A Valuations &amp; Open-Source Equity Infrastructure
+    </text>
+    <text x="600" y="232" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#94a3b8">
+      Cap Table Modeling  •  ESOP / RSU Vesting  •  Dilution Waterfalls  •  Cross-Border Compliance
+    </text>
+  </g>
+</svg>
