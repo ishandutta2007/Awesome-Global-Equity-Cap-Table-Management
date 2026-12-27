@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Global-Equity-Cap-Table-Management/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Global-Equity-Cap-Table-Management?style=flat-square" alt="GitHub Stars"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Global-Equity-Cap-Table-Management/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Global-Equity-Cap-Table-Management?style=flat-square" alt="GitHub_Stars"/></a>
   <a href="https://github.com/ishandutta2007/Awesome-Global-Equity-Cap-Table-Management/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome"/></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
@@ -57,45 +57,45 @@ The global cap table and equity management software market is estimated at **$84
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted descending by GitHub star count. Click any star badge to view the repository's stargazers.*
+*Sorted descending by GitHub Stars_Count. Click any Stars_Badge to view the repository's stargazers.*
 
-- **[NocoDB (`nocodb/nocodb`)](https://github.com/nocodb/nocodb)** [![GitHub stars](https://img.shields.io/github/stars/nocodb/nocodb?style=social&color=white)](https://github.com/nocodb/nocodb/stargazers)  
+- **[NocoDB (`nocodb/nocodb`)](https://github.com/nocodb/nocodb)** [![GitHub_Stars](https://img.shields.io/github/stars/nocodb/nocodb?style=social&color=white)](https://github.com/nocodb/nocodb/stargazers)  
   Open-source relational spreadsheet database widely used by founders and legal ops teams to build customizable vesting trackers, stakeholder registries, and SAFE conversion tables.
 
-- **[Paperless-ngx (`paperless-ngx/paperless-ngx`)](https://github.com/paperless-ngx/paperless-ngx)** [![GitHub stars](https://img.shields.io/github/stars/paperless-ngx/paperless-ngx?style=social&color=white)](https://github.com/paperless-ngx/paperless-ngx/stargazers)  
+- **[Paperless-ngx (`paperless-ngx/paperless-ngx`)](https://github.com/paperless-ngx/paperless-ngx)** [![GitHub_Stars](https://img.shields.io/github/stars/paperless-ngx/paperless-ngx?style=social&color=white)](https://github.com/paperless-ngx/paperless-ngx/stargazers)  
   Self-hosted open-source document management system with OCR for organizing signed stock certificates, 409A valuation reports, 83(b) filings, and board minutes.
 
-- **[ERPNext (`frappe/erpnext`)](https://github.com/frappe/erpnext)** [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
+- **[ERPNext (`frappe/erpnext`)](https://github.com/frappe/erpnext)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
   Open-source ERP featuring a native Shareholder and Share Transfer module tracking share classes, folio numbers, dividend distributions, and ledger entries.
 
-- **[DocuSeal (`docusealco/docuseal`)](https://github.com/docusealco/docuseal)** [![GitHub stars](https://img.shields.io/github/stars/docusealco/docuseal?style=social&color=white)](https://github.com/docusealco/docuseal/stargazers)  
+- **[DocuSeal (`docusealco/docuseal`)](https://github.com/docusealco/docuseal)** [![GitHub_Stars](https://img.shields.io/github/stars/docusealco/docuseal?style=social&color=white)](https://github.com/docusealco/docuseal/stargazers)  
   Self-hosted open-source document signing and fillable form platform ideal for collecting 83(b) election acknowledgments, accredited investor questionnaires, and grant acceptances.
 
-- **[Documenso (`documenso/documenso`)](https://github.com/documenso/documenso)** [![GitHub stars](https://img.shields.io/github/stars/documenso/documenso?style=social&color=white)](https://github.com/documenso/documenso/stargazers)  
+- **[Documenso (`documenso/documenso`)](https://github.com/documenso/documenso)** [![GitHub_Stars](https://img.shields.io/github/stars/documenso/documenso?style=social&color=white)](https://github.com/documenso/documenso/stargazers)  
   Leading open-source DocuSign alternative for executing board resolutions, founder stock purchase agreements (RSPAs), SAFE notes, and employee option grant notices.
 
-- **[Loomio (`loomio/loomio`)](https://github.com/loomio/loomio)** [![GitHub stars](https://img.shields.io/github/stars/loomio/loomio?style=social&color=white)](https://github.com/loomio/loomio/stargazers)  
+- **[Loomio (`loomio/loomio`)](https://github.com/loomio/loomio)** [![GitHub_Stars](https://img.shields.io/github/stars/loomio/loomio?style=social&color=white)](https://github.com/loomio/loomio/stargazers)  
   Open-source collaborative decision-making and governance platform used for shareholder proposals, proxy voting, and board resolution approvals.
 
-- **[Decidim (`decidim/decidim`)](https://github.com/decidim/decidim)** [![GitHub stars](https://img.shields.io/github/stars/decidim/decidim?style=social&color=white)](https://github.com/decidim/decidim/stargazers)  
+- **[Decidim (`decidim/decidim`)](https://github.com/decidim/decidim)** [![GitHub_Stars](https://img.shields.io/github/stars/decidim/decidim?style=social&color=white)](https://github.com/decidim/decidim/stargazers)  
   Open-source participatory governance framework supporting verifiable stakeholder voting, assemblies, and transparent corporate governance workflows.
 
-- **[Docassemble (`jhpyle/docassemble`)](https://github.com/jhpyle/docassemble)** [![GitHub stars](https://img.shields.io/github/stars/jhpyle/docassemble?style=social&color=white)](https://github.com/jhpyle/docassemble/stargazers)  
+- **[Docassemble (`jhpyle/docassemble`)](https://github.com/jhpyle/docassemble)** [![GitHub_Stars](https://img.shields.io/github/stars/jhpyle/docassemble?style=social&color=white)](https://github.com/jhpyle/docassemble/stargazers)  
   Open-source guided legal interview engine capable of generating customized equity incentive plans, option grant agreements, and board consent packages.
 
-- **[Captable (`captableinc/captable`)](https://github.com/captableinc/captable)** [![GitHub stars](https://img.shields.io/github/stars/captableinc/captable?style=social&color=white)](https://github.com/captableinc/captable/stargazers)  
+- **[Captable (`captableinc/captable`)](https://github.com/captableinc/captable)** [![GitHub_Stars](https://img.shields.io/github/stars/captableinc/captable?style=social&color=white)](https://github.com/captableinc/captable/stargazers)  
   Self-hosted open-source cap table alternative built with TypeScript, PostgreSQL, and MinIO for managing stakeholders, equity grants, vesting, and investor access.
 
-- **[Open Cap Table Coalition (`Open-Cap-Table-Coalition/Open-Cap-Format-OCF`)](https://github.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF)** [![GitHub stars](https://img.shields.io/github/stars/Open-Cap-Table-Coalition/Open-Cap-Format-OCF?style=social&color=white)](https://github.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/stargazers)  
+- **[Open Cap Table Coalition (`Open-Cap-Table-Coalition/Open-Cap-Format-OCF`)](https://github.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF)** [![GitHub_Stars](https://img.shields.io/github/stars/Open-Cap-Table-Coalition/Open-Cap-Format-OCF?style=social&color=white)](https://github.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/stargazers)  
   Industry-standard open-source JSON Schema, TypeScript types, and CLI toolkit (`@open-captable/cli`) defining portable, vendor-neutral capitalization table data structures.
 
-- **[OpenCap Stack (`Open-Cap-Stack/opencap`)](https://github.com/Open-Cap-Stack/opencap)** [![GitHub stars](https://img.shields.io/github/stars/Open-Cap-Stack/opencap?style=social&color=white)](https://github.com/Open-Cap-Stack/opencap/stargazers)  
+- **[OpenCap Stack (`Open-Cap-Stack/opencap`)](https://github.com/Open-Cap-Stack/opencap)** [![GitHub_Stars](https://img.shields.io/github/stars/Open-Cap-Stack/opencap?style=social&color=white)](https://github.com/Open-Cap-Stack/opencap/stargazers)  
   Full-featured open-source cap table and equity management platform aligned with OCF schemas, supporting share classes, SAFE notes, vesting schedules, 409A tracking, and data rooms.
 
-- **[Capy (`zain/capy`)](https://github.com/zain/capy)** [![GitHub stars](https://img.shields.io/github/stars/zain/capy?style=social&color=white)](https://github.com/zain/capy/stargazers)  
+- **[Capy (`zain/capy`)](https://github.com/zain/capy)** [![GitHub_Stars](https://img.shields.io/github/stars/zain/capy?style=social&color=white)](https://github.com/zain/capy/stargazers)  
   Lightweight open-source cap table modeling and dilution calculation project for early-stage startups.
 
-- **[Tevatron (`Open-Cap-Table-Coalition/Tevatron`)](https://github.com/Open-Cap-Table-Coalition/Tevatron)** [![GitHub stars](https://img.shields.io/github/stars/Open-Cap-Table-Coalition/Tevatron?style=social&color=white)](https://github.com/Open-Cap-Table-Coalition/Tevatron/stargazers)  
+- **[Tevatron (`Open-Cap-Table-Coalition/Tevatron`)](https://github.com/Open-Cap-Table-Coalition/Tevatron)** [![GitHub_Stars](https://img.shields.io/github/stars/Open-Cap-Table-Coalition/Tevatron?style=social&color=white)](https://github.com/Open-Cap-Table-Coalition/Tevatron/stargazers)  
   Open-source tooling converting Carta OpenAPI schemas into portable Open Cap Table Format (OCF) data structures.
 
 **🧩 Recommended Open-Source Stack**: Combine **OpenCap Stack** or **Captable** (core OCF-compliant cap table & waterfall engine) with **Open-Cap-Format-OCF CLI** (portable JSON backup & validation), **Documenso** or **DocuSeal** (option grant & SAFE e-signatures), and **Paperless-ngx** (409A & signed certificate vault) for a complete, sovereign equity management platform.
